@@ -11,6 +11,14 @@ class User extends Authenticatable
 
     protected $hidden = ['password', 'remember_token'];
 
+    /** Foydalanuvchilarni faqat shu login boshqaradi. */
+    public const ADMIN = 'admin';
+
+    public function isAdmin(): bool
+    {
+        return $this->login === self::ADMIN;
+    }
+
     protected function casts(): array
     {
         return ['password' => 'hashed'];

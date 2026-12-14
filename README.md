@@ -7,6 +7,7 @@ Kamera kompyuteridagi veb-ilova (`rks_recorder`) jadvalni shu serverdan o'zi oli
 |---|---|---|
 | Chop etish (ro'yxat, oldindan ko'rish, chop etish) | `/` | **login shart emas** |
 | Raqamlarni boshqarish (qo'shish, faol / zaxira / olib tashlash) | `/admin` | **login kerak** |
+| Foydalanuvchilar (login va parol yaratish, almashtirish, o'chirish) | `/admin/foydalanuvchilar` | **faqat `admin` logini** |
 | Kamera veb-ilovasi uchun jadval | `/api/v1/jadval` | `Authorization: Bearer <RKS_API_TOKEN>` |
 | Server ishlayaptimi | `/up` | ochiq |
 
@@ -60,7 +61,7 @@ Bu `database/data/boshlangich.json` dagi 1020 ta raqamni yuklaydi (2026-12-14 ho
 | Sort | 7 | 13 | 0 |
 | Garaj | 54 | 846 | 1 (63) |
 
-Mutaxassis foydalanuvchisini yarating (parol so'raladi):
+`admin` foydalanuvchisini yarating (parol so'raladi). Qolganlarga login va parolni `admin` saytning o'zida, `/admin/foydalanuvchilar` da yaratadi:
 
 ```
 php artisan rks:foydalanuvchi admin --ism="Familiya Ism"

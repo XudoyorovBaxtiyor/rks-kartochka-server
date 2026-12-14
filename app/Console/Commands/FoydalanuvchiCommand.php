@@ -20,8 +20,12 @@ class FoydalanuvchiCommand extends Command
 
             return self::SUCCESS;
         }
-        $p1 = (string) $this->secret('Parol (kamida 8 belgi)');
-        $p2 = (string) $this->secret('Parolni qayta kiriting');
+        // yangilash.ps1 parolni savolsiz, muhit o'zgaruvchisi orqali beradi
+        $p1 = $p2 = (string) getenv('RKS_YANGI_PAROL');
+        if ($p1 === '') {
+            $p1 = (string) $this->secret('Parol (kamida 8 belgi)');
+            $p2 = (string) $this->secret('Parolni qayta kiriting');
+        }
         if (strlen($p1) < 8 || $p1 !== $p2) {
             $this->error("Parollar mos emas yoki 8 belgidan qisqa");
 

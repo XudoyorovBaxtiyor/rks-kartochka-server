@@ -52,6 +52,7 @@
     <a href="{{ route('chop') }}">Chop etish</a>
     @auth
       <a href="{{ route('admin') }}">Raqamlarni boshqarish</a>
+      @can('foydalanuvchilar')<a href="{{ route('foydalanuvchilar') }}">Foydalanuvchilar</a>@endcan
       <span class="s">{{ auth()->user()->name }}</span>
       <form method="post" action="{{ route('logout') }}">@csrf<button type="submit">Chiqish</button></form>
     @else
