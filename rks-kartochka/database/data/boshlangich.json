@@ -1,0 +1,6122 @@
+[
+    {
+        "tur": "ekskavator",
+        "raqam": "1",
+        "marker": 1,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "2",
+        "marker": 2,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "3",
+        "marker": 3,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "4",
+        "marker": 4,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "5",
+        "marker": 5,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "6",
+        "marker": 6,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "7",
+        "marker": 7,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "8",
+        "marker": 8,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "9",
+        "marker": 9,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "10",
+        "marker": 26,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "11",
+        "marker": 10,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "12",
+        "marker": 27,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "13",
+        "marker": 28,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "14",
+        "marker": 29,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "15",
+        "marker": 30,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "16",
+        "marker": 31,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "17",
+        "marker": 32,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "18",
+        "marker": 11,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "19",
+        "marker": 33,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "20",
+        "marker": 34,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "21",
+        "marker": 35,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "22",
+        "marker": 36,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "23",
+        "marker": 37,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "24",
+        "marker": 38,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "25",
+        "marker": 39,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "26",
+        "marker": 40,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "27",
+        "marker": 41,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "28",
+        "marker": 42,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "29",
+        "marker": 43,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "30",
+        "marker": 44,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "31",
+        "marker": 45,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "32",
+        "marker": 46,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "33",
+        "marker": 12,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "34",
+        "marker": 47,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "35",
+        "marker": 48,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "36",
+        "marker": 49,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "37",
+        "marker": 50,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "38",
+        "marker": 51,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "39",
+        "marker": 52,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "40",
+        "marker": 13,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "41",
+        "marker": 53,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "42",
+        "marker": 14,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "43",
+        "marker": 54,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "44",
+        "marker": 55,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "45",
+        "marker": 15,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "46",
+        "marker": 16,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "47",
+        "marker": 56,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "48",
+        "marker": 17,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "49",
+        "marker": 57,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "50",
+        "marker": 58,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "51",
+        "marker": 59,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "52",
+        "marker": 18,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "53",
+        "marker": 60,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "54",
+        "marker": 19,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "55",
+        "marker": 61,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "56",
+        "marker": 62,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "57",
+        "marker": 20,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "58",
+        "marker": 21,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "59",
+        "marker": 63,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "60",
+        "marker": 64,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "61",
+        "marker": 22,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "62",
+        "marker": 23,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "63",
+        "marker": 65,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "64",
+        "marker": 66,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "65",
+        "marker": 24,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "66",
+        "marker": 67,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "67",
+        "marker": 68,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "68",
+        "marker": 25,
+        "holat": "faol"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "69",
+        "marker": 69,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "70",
+        "marker": 70,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "71",
+        "marker": 71,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "72",
+        "marker": 72,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "73",
+        "marker": 73,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "74",
+        "marker": 74,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "75",
+        "marker": 75,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "76",
+        "marker": 76,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "77",
+        "marker": 77,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "78",
+        "marker": 78,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "79",
+        "marker": 79,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "80",
+        "marker": 80,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "81",
+        "marker": 81,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "82",
+        "marker": 82,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "83",
+        "marker": 83,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "84",
+        "marker": 84,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "85",
+        "marker": 85,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "86",
+        "marker": 86,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "87",
+        "marker": 87,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "88",
+        "marker": 88,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "89",
+        "marker": 89,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "90",
+        "marker": 90,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "91",
+        "marker": 91,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "92",
+        "marker": 92,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "93",
+        "marker": 93,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "94",
+        "marker": 94,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "95",
+        "marker": 95,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "96",
+        "marker": 96,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "97",
+        "marker": 97,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "98",
+        "marker": 98,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "ekskavator",
+        "raqam": "99",
+        "marker": 99,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "1",
+        "marker": 1,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "2",
+        "marker": 2,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "3",
+        "marker": 3,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "4",
+        "marker": 4,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "5",
+        "marker": 5,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "6",
+        "marker": 6,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "7",
+        "marker": 7,
+        "holat": "faol"
+    },
+    {
+        "tur": "sort",
+        "raqam": "8",
+        "marker": 8,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "9",
+        "marker": 9,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "10",
+        "marker": 10,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "11",
+        "marker": 11,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "12",
+        "marker": 12,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "13",
+        "marker": 13,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "14",
+        "marker": 14,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "15",
+        "marker": 15,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "16",
+        "marker": 16,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "17",
+        "marker": 17,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "18",
+        "marker": 18,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "19",
+        "marker": 19,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "sort",
+        "raqam": "20",
+        "marker": 20,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "63",
+        "marker": 1,
+        "holat": "olib"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "100",
+        "marker": 56,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "101",
+        "marker": 57,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "102",
+        "marker": 58,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "103",
+        "marker": 59,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "104",
+        "marker": 60,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "105",
+        "marker": 61,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "106",
+        "marker": 62,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "107",
+        "marker": 63,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "108",
+        "marker": 64,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "109",
+        "marker": 65,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "110",
+        "marker": 66,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "111",
+        "marker": 67,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "112",
+        "marker": 68,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "113",
+        "marker": 69,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "114",
+        "marker": 70,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "115",
+        "marker": 71,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "116",
+        "marker": 72,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "117",
+        "marker": 73,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "118",
+        "marker": 74,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "119",
+        "marker": 75,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "120",
+        "marker": 76,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "121",
+        "marker": 77,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "122",
+        "marker": 78,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "123",
+        "marker": 79,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "124",
+        "marker": 80,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "125",
+        "marker": 81,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "126",
+        "marker": 82,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "127",
+        "marker": 83,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "128",
+        "marker": 84,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "129",
+        "marker": 85,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "130",
+        "marker": 86,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "131",
+        "marker": 87,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "132",
+        "marker": 88,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "133",
+        "marker": 89,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "134",
+        "marker": 90,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "135",
+        "marker": 91,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "136",
+        "marker": 92,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "137",
+        "marker": 93,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "138",
+        "marker": 94,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "139",
+        "marker": 95,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "140",
+        "marker": 96,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "141",
+        "marker": 97,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "142",
+        "marker": 98,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "143",
+        "marker": 99,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "144",
+        "marker": 100,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "145",
+        "marker": 101,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "146",
+        "marker": 102,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "147",
+        "marker": 103,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "148",
+        "marker": 104,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "149",
+        "marker": 105,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "150",
+        "marker": 106,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "151",
+        "marker": 107,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "152",
+        "marker": 108,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "153",
+        "marker": 109,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "154",
+        "marker": 110,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "155",
+        "marker": 111,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "156",
+        "marker": 112,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "157",
+        "marker": 113,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "158",
+        "marker": 114,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "159",
+        "marker": 115,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "160",
+        "marker": 116,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "161",
+        "marker": 117,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "162",
+        "marker": 118,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "163",
+        "marker": 119,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "164",
+        "marker": 120,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "165",
+        "marker": 121,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "166",
+        "marker": 122,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "167",
+        "marker": 123,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "168",
+        "marker": 124,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "169",
+        "marker": 125,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "170",
+        "marker": 126,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "171",
+        "marker": 127,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "172",
+        "marker": 128,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "173",
+        "marker": 129,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "174",
+        "marker": 130,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "175",
+        "marker": 131,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "176",
+        "marker": 132,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "177",
+        "marker": 133,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "178",
+        "marker": 134,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "179",
+        "marker": 135,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "180",
+        "marker": 136,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "181",
+        "marker": 137,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "182",
+        "marker": 138,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "183",
+        "marker": 139,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "184",
+        "marker": 140,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "185",
+        "marker": 141,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "186",
+        "marker": 142,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "187",
+        "marker": 143,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "188",
+        "marker": 144,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "189",
+        "marker": 145,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "190",
+        "marker": 146,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "191",
+        "marker": 147,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "192",
+        "marker": 148,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "193",
+        "marker": 149,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "194",
+        "marker": 150,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "195",
+        "marker": 151,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "196",
+        "marker": 152,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "197",
+        "marker": 153,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "198",
+        "marker": 154,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "199",
+        "marker": 155,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "200",
+        "marker": 156,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "201",
+        "marker": 157,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "202",
+        "marker": 158,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "203",
+        "marker": 159,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "204",
+        "marker": 160,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "205",
+        "marker": 161,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "206",
+        "marker": 162,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "207",
+        "marker": 163,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "208",
+        "marker": 164,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "209",
+        "marker": 165,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "210",
+        "marker": 166,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "211",
+        "marker": 167,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "212",
+        "marker": 168,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "213",
+        "marker": 169,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "214",
+        "marker": 170,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "215",
+        "marker": 171,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "216",
+        "marker": 172,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "217",
+        "marker": 173,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "218",
+        "marker": 174,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "219",
+        "marker": 175,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "220",
+        "marker": 176,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "221",
+        "marker": 177,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "222",
+        "marker": 178,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "223",
+        "marker": 179,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "224",
+        "marker": 180,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "225",
+        "marker": 181,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "226",
+        "marker": 182,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "227",
+        "marker": 183,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "228",
+        "marker": 184,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "229",
+        "marker": 185,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "230",
+        "marker": 186,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "231",
+        "marker": 187,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "232",
+        "marker": 188,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "233",
+        "marker": 189,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "234",
+        "marker": 190,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "235",
+        "marker": 191,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "236",
+        "marker": 192,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "237",
+        "marker": 193,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "238",
+        "marker": 194,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "239",
+        "marker": 195,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "240",
+        "marker": 196,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "241",
+        "marker": 197,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "242",
+        "marker": 198,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "243",
+        "marker": 199,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "244",
+        "marker": 200,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "245",
+        "marker": 201,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "246",
+        "marker": 202,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "247",
+        "marker": 203,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "248",
+        "marker": 204,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "249",
+        "marker": 205,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "250",
+        "marker": 206,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "251",
+        "marker": 207,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "252",
+        "marker": 208,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "253",
+        "marker": 209,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "254",
+        "marker": 210,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "255",
+        "marker": 211,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "256",
+        "marker": 212,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "257",
+        "marker": 213,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "258",
+        "marker": 214,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "259",
+        "marker": 215,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "260",
+        "marker": 216,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "261",
+        "marker": 217,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "262",
+        "marker": 218,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "263",
+        "marker": 219,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "264",
+        "marker": 220,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "265",
+        "marker": 221,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "266",
+        "marker": 222,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "267",
+        "marker": 223,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "268",
+        "marker": 224,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "269",
+        "marker": 225,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "270",
+        "marker": 226,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "271",
+        "marker": 227,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "272",
+        "marker": 228,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "273",
+        "marker": 229,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "274",
+        "marker": 230,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "275",
+        "marker": 231,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "276",
+        "marker": 232,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "277",
+        "marker": 233,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "278",
+        "marker": 234,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "279",
+        "marker": 235,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "280",
+        "marker": 236,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "281",
+        "marker": 237,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "282",
+        "marker": 238,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "283",
+        "marker": 239,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "284",
+        "marker": 240,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "285",
+        "marker": 241,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "286",
+        "marker": 242,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "287",
+        "marker": 243,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "288",
+        "marker": 244,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "289",
+        "marker": 245,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "290",
+        "marker": 246,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "291",
+        "marker": 247,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "292",
+        "marker": 248,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "293",
+        "marker": 249,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "294",
+        "marker": 250,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "295",
+        "marker": 251,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "296",
+        "marker": 252,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "297",
+        "marker": 253,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "298",
+        "marker": 254,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "299",
+        "marker": 255,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "300",
+        "marker": 256,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "301",
+        "marker": 257,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "302",
+        "marker": 258,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "303",
+        "marker": 259,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "304",
+        "marker": 260,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "305",
+        "marker": 261,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "306",
+        "marker": 262,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "307",
+        "marker": 263,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "308",
+        "marker": 264,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "309",
+        "marker": 265,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "310",
+        "marker": 266,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "311",
+        "marker": 267,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "312",
+        "marker": 268,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "313",
+        "marker": 269,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "314",
+        "marker": 270,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "315",
+        "marker": 271,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "316",
+        "marker": 272,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "317",
+        "marker": 273,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "318",
+        "marker": 274,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "319",
+        "marker": 275,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "320",
+        "marker": 276,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "321",
+        "marker": 277,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "322",
+        "marker": 278,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "323",
+        "marker": 279,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "324",
+        "marker": 280,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "325",
+        "marker": 281,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "326",
+        "marker": 282,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "327",
+        "marker": 283,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "328",
+        "marker": 284,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "329",
+        "marker": 285,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "330",
+        "marker": 286,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "331",
+        "marker": 287,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "332",
+        "marker": 288,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "333",
+        "marker": 289,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "334",
+        "marker": 290,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "335",
+        "marker": 291,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "336",
+        "marker": 292,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "337",
+        "marker": 293,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "338",
+        "marker": 294,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "339",
+        "marker": 295,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "340",
+        "marker": 296,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "341",
+        "marker": 297,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "342",
+        "marker": 298,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "343",
+        "marker": 299,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "344",
+        "marker": 300,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "345",
+        "marker": 301,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "346",
+        "marker": 302,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "347",
+        "marker": 303,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "348",
+        "marker": 304,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "349",
+        "marker": 305,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "350",
+        "marker": 306,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "351",
+        "marker": 307,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "352",
+        "marker": 308,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "353",
+        "marker": 309,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "354",
+        "marker": 310,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "355",
+        "marker": 311,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "356",
+        "marker": 312,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "357",
+        "marker": 313,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "358",
+        "marker": 314,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "359",
+        "marker": 315,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "360",
+        "marker": 316,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "361",
+        "marker": 317,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "362",
+        "marker": 318,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "363",
+        "marker": 319,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "364",
+        "marker": 320,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "365",
+        "marker": 321,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "366",
+        "marker": 322,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "367",
+        "marker": 323,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "368",
+        "marker": 324,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "369",
+        "marker": 325,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "370",
+        "marker": 326,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "371",
+        "marker": 327,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "372",
+        "marker": 328,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "373",
+        "marker": 329,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "374",
+        "marker": 330,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "375",
+        "marker": 331,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "376",
+        "marker": 332,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "377",
+        "marker": 333,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "378",
+        "marker": 334,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "379",
+        "marker": 335,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "380",
+        "marker": 336,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "381",
+        "marker": 337,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "382",
+        "marker": 338,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "383",
+        "marker": 339,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "384",
+        "marker": 340,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "385",
+        "marker": 341,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "386",
+        "marker": 342,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "387",
+        "marker": 343,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "388",
+        "marker": 344,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "389",
+        "marker": 345,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "390",
+        "marker": 346,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "391",
+        "marker": 347,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "392",
+        "marker": 348,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "393",
+        "marker": 349,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "394",
+        "marker": 350,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "395",
+        "marker": 351,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "396",
+        "marker": 352,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "397",
+        "marker": 353,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "398",
+        "marker": 354,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "399",
+        "marker": 355,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "400",
+        "marker": 356,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "401",
+        "marker": 357,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "402",
+        "marker": 358,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "403",
+        "marker": 359,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "404",
+        "marker": 360,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "405",
+        "marker": 361,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "406",
+        "marker": 362,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "407",
+        "marker": 363,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "408",
+        "marker": 364,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "409",
+        "marker": 365,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "410",
+        "marker": 366,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "411",
+        "marker": 367,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "412",
+        "marker": 368,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "413",
+        "marker": 369,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "414",
+        "marker": 370,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "415",
+        "marker": 371,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "416",
+        "marker": 372,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "417",
+        "marker": 373,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "418",
+        "marker": 374,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "419",
+        "marker": 375,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "420",
+        "marker": 376,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "421",
+        "marker": 377,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "422",
+        "marker": 378,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "423",
+        "marker": 379,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "424",
+        "marker": 380,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "425",
+        "marker": 381,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "426",
+        "marker": 382,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "427",
+        "marker": 383,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "428",
+        "marker": 384,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "429",
+        "marker": 385,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "430",
+        "marker": 386,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "431",
+        "marker": 387,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "432",
+        "marker": 388,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "433",
+        "marker": 389,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "434",
+        "marker": 390,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "435",
+        "marker": 391,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "436",
+        "marker": 392,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "437",
+        "marker": 393,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "438",
+        "marker": 394,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "439",
+        "marker": 395,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "440",
+        "marker": 396,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "441",
+        "marker": 397,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "442",
+        "marker": 398,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "443",
+        "marker": 399,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "444",
+        "marker": 400,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "445",
+        "marker": 401,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "446",
+        "marker": 402,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "447",
+        "marker": 403,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "448",
+        "marker": 404,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "449",
+        "marker": 405,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "450",
+        "marker": 406,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "451",
+        "marker": 407,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "452",
+        "marker": 408,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "453",
+        "marker": 409,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "454",
+        "marker": 410,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "455",
+        "marker": 411,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "456",
+        "marker": 412,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "457",
+        "marker": 413,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "458",
+        "marker": 414,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "459",
+        "marker": 415,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "460",
+        "marker": 416,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "461",
+        "marker": 417,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "462",
+        "marker": 418,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "463",
+        "marker": 419,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "464",
+        "marker": 420,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "465",
+        "marker": 421,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "466",
+        "marker": 422,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "467",
+        "marker": 423,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "468",
+        "marker": 424,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "469",
+        "marker": 425,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "470",
+        "marker": 426,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "471",
+        "marker": 427,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "472",
+        "marker": 428,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "473",
+        "marker": 429,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "474",
+        "marker": 430,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "475",
+        "marker": 431,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "476",
+        "marker": 432,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "477",
+        "marker": 433,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "478",
+        "marker": 434,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "479",
+        "marker": 435,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "480",
+        "marker": 436,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "481",
+        "marker": 437,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "482",
+        "marker": 438,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "483",
+        "marker": 439,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "484",
+        "marker": 440,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "485",
+        "marker": 441,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "486",
+        "marker": 442,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "487",
+        "marker": 443,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "488",
+        "marker": 444,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "489",
+        "marker": 445,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "490",
+        "marker": 446,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "491",
+        "marker": 447,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "492",
+        "marker": 448,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "493",
+        "marker": 449,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "494",
+        "marker": 450,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "495",
+        "marker": 451,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "496",
+        "marker": 452,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "497",
+        "marker": 453,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "498",
+        "marker": 454,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "499",
+        "marker": 455,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "500",
+        "marker": 456,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "501",
+        "marker": 457,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "502",
+        "marker": 458,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "503",
+        "marker": 459,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "504",
+        "marker": 460,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "505",
+        "marker": 461,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "506",
+        "marker": 462,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "507",
+        "marker": 463,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "508",
+        "marker": 464,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "509",
+        "marker": 465,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "510",
+        "marker": 466,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "511",
+        "marker": 467,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "512",
+        "marker": 468,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "513",
+        "marker": 469,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "514",
+        "marker": 470,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "515",
+        "marker": 471,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "516",
+        "marker": 472,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "517",
+        "marker": 473,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "518",
+        "marker": 474,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "519",
+        "marker": 475,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "520",
+        "marker": 476,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "521",
+        "marker": 477,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "522",
+        "marker": 478,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "523",
+        "marker": 479,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "524",
+        "marker": 480,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "525",
+        "marker": 2,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "526",
+        "marker": 481,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "527",
+        "marker": 482,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "528",
+        "marker": 483,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "529",
+        "marker": 3,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "530",
+        "marker": 4,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "531",
+        "marker": 5,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "532",
+        "marker": 484,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "533",
+        "marker": 485,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "534",
+        "marker": 486,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "535",
+        "marker": 487,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "536",
+        "marker": 488,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "537",
+        "marker": 489,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "538",
+        "marker": 490,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "539",
+        "marker": 491,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "540",
+        "marker": 492,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "541",
+        "marker": 493,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "542",
+        "marker": 494,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "543",
+        "marker": 495,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "544",
+        "marker": 496,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "545",
+        "marker": 497,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "546",
+        "marker": 498,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "547",
+        "marker": 499,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "548",
+        "marker": 500,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "549",
+        "marker": 501,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "550",
+        "marker": 502,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "551",
+        "marker": 503,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "552",
+        "marker": 504,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "553",
+        "marker": 505,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "554",
+        "marker": 506,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "555",
+        "marker": 507,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "556",
+        "marker": 508,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "557",
+        "marker": 509,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "558",
+        "marker": 510,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "559",
+        "marker": 511,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "560",
+        "marker": 512,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "561",
+        "marker": 6,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "562",
+        "marker": 513,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "563",
+        "marker": 514,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "564",
+        "marker": 515,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "565",
+        "marker": 516,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "566",
+        "marker": 517,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "567",
+        "marker": 518,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "568",
+        "marker": 519,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "569",
+        "marker": 520,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "570",
+        "marker": 521,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "571",
+        "marker": 522,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "572",
+        "marker": 523,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "573",
+        "marker": 524,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "574",
+        "marker": 525,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "575",
+        "marker": 526,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "576",
+        "marker": 527,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "577",
+        "marker": 7,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "578",
+        "marker": 8,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "579",
+        "marker": 9,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "580",
+        "marker": 10,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "581",
+        "marker": 11,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "582",
+        "marker": 12,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "583",
+        "marker": 13,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "584",
+        "marker": 14,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "585",
+        "marker": 15,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "586",
+        "marker": 16,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "587",
+        "marker": 17,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "588",
+        "marker": 18,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "589",
+        "marker": 19,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "590",
+        "marker": 20,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "591",
+        "marker": 21,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "592",
+        "marker": 528,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "593",
+        "marker": 22,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "594",
+        "marker": 23,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "595",
+        "marker": 24,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "596",
+        "marker": 25,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "597",
+        "marker": 26,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "598",
+        "marker": 27,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "599",
+        "marker": 28,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "600",
+        "marker": 529,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "601",
+        "marker": 530,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "602",
+        "marker": 531,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "603",
+        "marker": 532,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "604",
+        "marker": 533,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "605",
+        "marker": 534,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "606",
+        "marker": 535,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "607",
+        "marker": 536,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "608",
+        "marker": 537,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "609",
+        "marker": 538,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "610",
+        "marker": 539,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "611",
+        "marker": 540,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "612",
+        "marker": 541,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "613",
+        "marker": 542,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "614",
+        "marker": 543,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "615",
+        "marker": 544,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "616",
+        "marker": 545,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "617",
+        "marker": 546,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "618",
+        "marker": 547,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "619",
+        "marker": 548,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "620",
+        "marker": 549,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "621",
+        "marker": 550,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "622",
+        "marker": 551,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "623",
+        "marker": 552,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "624",
+        "marker": 553,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "625",
+        "marker": 29,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "626",
+        "marker": 30,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "627",
+        "marker": 554,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "628",
+        "marker": 31,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "629",
+        "marker": 555,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "630",
+        "marker": 32,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "631",
+        "marker": 33,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "632",
+        "marker": 34,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "633",
+        "marker": 556,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "634",
+        "marker": 557,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "635",
+        "marker": 558,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "636",
+        "marker": 559,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "637",
+        "marker": 560,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "638",
+        "marker": 561,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "639",
+        "marker": 562,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "640",
+        "marker": 563,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "641",
+        "marker": 564,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "642",
+        "marker": 565,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "643",
+        "marker": 566,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "644",
+        "marker": 567,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "645",
+        "marker": 568,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "646",
+        "marker": 569,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "647",
+        "marker": 570,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "648",
+        "marker": 571,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "649",
+        "marker": 572,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "650",
+        "marker": 573,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "651",
+        "marker": 574,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "652",
+        "marker": 575,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "653",
+        "marker": 576,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "654",
+        "marker": 577,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "655",
+        "marker": 578,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "656",
+        "marker": 579,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "657",
+        "marker": 580,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "658",
+        "marker": 581,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "659",
+        "marker": 582,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "660",
+        "marker": 583,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "661",
+        "marker": 584,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "662",
+        "marker": 585,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "663",
+        "marker": 586,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "664",
+        "marker": 587,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "665",
+        "marker": 588,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "666",
+        "marker": 589,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "667",
+        "marker": 590,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "668",
+        "marker": 591,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "669",
+        "marker": 592,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "670",
+        "marker": 593,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "671",
+        "marker": 594,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "672",
+        "marker": 595,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "673",
+        "marker": 596,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "674",
+        "marker": 597,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "675",
+        "marker": 598,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "676",
+        "marker": 599,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "677",
+        "marker": 600,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "678",
+        "marker": 35,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "679",
+        "marker": 36,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "680",
+        "marker": 37,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "681",
+        "marker": 38,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "682",
+        "marker": 39,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "683",
+        "marker": 40,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "684",
+        "marker": 41,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "685",
+        "marker": 42,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "686",
+        "marker": 43,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "687",
+        "marker": 44,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "688",
+        "marker": 45,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "689",
+        "marker": 46,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "690",
+        "marker": 47,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "691",
+        "marker": 48,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "692",
+        "marker": 49,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "693",
+        "marker": 50,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "694",
+        "marker": 51,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "695",
+        "marker": 601,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "696",
+        "marker": 52,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "697",
+        "marker": 53,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "698",
+        "marker": 54,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "699",
+        "marker": 55,
+        "holat": "faol"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "700",
+        "marker": 602,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "701",
+        "marker": 603,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "702",
+        "marker": 604,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "703",
+        "marker": 605,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "704",
+        "marker": 606,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "705",
+        "marker": 607,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "706",
+        "marker": 608,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "707",
+        "marker": 609,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "708",
+        "marker": 610,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "709",
+        "marker": 611,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "710",
+        "marker": 612,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "711",
+        "marker": 613,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "712",
+        "marker": 614,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "713",
+        "marker": 615,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "714",
+        "marker": 616,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "715",
+        "marker": 617,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "716",
+        "marker": 618,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "717",
+        "marker": 619,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "718",
+        "marker": 620,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "719",
+        "marker": 621,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "720",
+        "marker": 622,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "721",
+        "marker": 623,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "722",
+        "marker": 624,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "723",
+        "marker": 625,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "724",
+        "marker": 626,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "725",
+        "marker": 627,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "726",
+        "marker": 628,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "727",
+        "marker": 629,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "728",
+        "marker": 630,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "729",
+        "marker": 631,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "730",
+        "marker": 632,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "731",
+        "marker": 633,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "732",
+        "marker": 634,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "733",
+        "marker": 635,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "734",
+        "marker": 636,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "735",
+        "marker": 637,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "736",
+        "marker": 638,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "737",
+        "marker": 639,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "738",
+        "marker": 640,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "739",
+        "marker": 641,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "740",
+        "marker": 642,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "741",
+        "marker": 643,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "742",
+        "marker": 644,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "743",
+        "marker": 645,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "744",
+        "marker": 646,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "745",
+        "marker": 647,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "746",
+        "marker": 648,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "747",
+        "marker": 649,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "748",
+        "marker": 650,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "749",
+        "marker": 651,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "750",
+        "marker": 652,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "751",
+        "marker": 653,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "752",
+        "marker": 654,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "753",
+        "marker": 655,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "754",
+        "marker": 656,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "755",
+        "marker": 657,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "756",
+        "marker": 658,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "757",
+        "marker": 659,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "758",
+        "marker": 660,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "759",
+        "marker": 661,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "760",
+        "marker": 662,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "761",
+        "marker": 663,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "762",
+        "marker": 664,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "763",
+        "marker": 665,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "764",
+        "marker": 666,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "765",
+        "marker": 667,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "766",
+        "marker": 668,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "767",
+        "marker": 669,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "768",
+        "marker": 670,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "769",
+        "marker": 671,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "770",
+        "marker": 672,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "771",
+        "marker": 673,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "772",
+        "marker": 674,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "773",
+        "marker": 675,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "774",
+        "marker": 676,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "775",
+        "marker": 677,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "776",
+        "marker": 678,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "777",
+        "marker": 679,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "778",
+        "marker": 680,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "779",
+        "marker": 681,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "780",
+        "marker": 682,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "781",
+        "marker": 683,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "782",
+        "marker": 684,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "783",
+        "marker": 685,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "784",
+        "marker": 686,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "785",
+        "marker": 687,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "786",
+        "marker": 688,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "787",
+        "marker": 689,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "788",
+        "marker": 690,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "789",
+        "marker": 691,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "790",
+        "marker": 692,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "791",
+        "marker": 693,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "792",
+        "marker": 694,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "793",
+        "marker": 695,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "794",
+        "marker": 696,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "795",
+        "marker": 697,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "796",
+        "marker": 698,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "797",
+        "marker": 699,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "798",
+        "marker": 700,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "799",
+        "marker": 701,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "800",
+        "marker": 702,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "801",
+        "marker": 703,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "802",
+        "marker": 704,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "803",
+        "marker": 705,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "804",
+        "marker": 706,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "805",
+        "marker": 707,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "806",
+        "marker": 708,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "807",
+        "marker": 709,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "808",
+        "marker": 710,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "809",
+        "marker": 711,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "810",
+        "marker": 712,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "811",
+        "marker": 713,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "812",
+        "marker": 714,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "813",
+        "marker": 715,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "814",
+        "marker": 716,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "815",
+        "marker": 717,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "816",
+        "marker": 718,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "817",
+        "marker": 719,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "818",
+        "marker": 720,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "819",
+        "marker": 721,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "820",
+        "marker": 722,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "821",
+        "marker": 723,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "822",
+        "marker": 724,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "823",
+        "marker": 725,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "824",
+        "marker": 726,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "825",
+        "marker": 727,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "826",
+        "marker": 728,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "827",
+        "marker": 729,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "828",
+        "marker": 730,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "829",
+        "marker": 731,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "830",
+        "marker": 732,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "831",
+        "marker": 733,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "832",
+        "marker": 734,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "833",
+        "marker": 735,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "834",
+        "marker": 736,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "835",
+        "marker": 737,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "836",
+        "marker": 738,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "837",
+        "marker": 739,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "838",
+        "marker": 740,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "839",
+        "marker": 741,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "840",
+        "marker": 742,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "841",
+        "marker": 743,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "842",
+        "marker": 744,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "843",
+        "marker": 745,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "844",
+        "marker": 746,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "845",
+        "marker": 747,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "846",
+        "marker": 748,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "847",
+        "marker": 749,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "848",
+        "marker": 750,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "849",
+        "marker": 751,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "850",
+        "marker": 752,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "851",
+        "marker": 753,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "852",
+        "marker": 754,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "853",
+        "marker": 755,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "854",
+        "marker": 756,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "855",
+        "marker": 757,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "856",
+        "marker": 758,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "857",
+        "marker": 759,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "858",
+        "marker": 760,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "859",
+        "marker": 761,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "860",
+        "marker": 762,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "861",
+        "marker": 763,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "862",
+        "marker": 764,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "863",
+        "marker": 765,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "864",
+        "marker": 766,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "865",
+        "marker": 767,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "866",
+        "marker": 768,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "867",
+        "marker": 769,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "868",
+        "marker": 770,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "869",
+        "marker": 771,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "870",
+        "marker": 772,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "871",
+        "marker": 773,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "872",
+        "marker": 774,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "873",
+        "marker": 775,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "874",
+        "marker": 776,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "875",
+        "marker": 777,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "876",
+        "marker": 778,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "877",
+        "marker": 779,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "878",
+        "marker": 780,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "879",
+        "marker": 781,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "880",
+        "marker": 782,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "881",
+        "marker": 783,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "882",
+        "marker": 784,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "883",
+        "marker": 785,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "884",
+        "marker": 786,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "885",
+        "marker": 787,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "886",
+        "marker": 788,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "887",
+        "marker": 789,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "888",
+        "marker": 790,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "889",
+        "marker": 791,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "890",
+        "marker": 792,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "891",
+        "marker": 793,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "892",
+        "marker": 794,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "893",
+        "marker": 795,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "894",
+        "marker": 796,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "895",
+        "marker": 797,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "896",
+        "marker": 798,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "897",
+        "marker": 799,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "898",
+        "marker": 800,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "899",
+        "marker": 801,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "900",
+        "marker": 802,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "901",
+        "marker": 803,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "902",
+        "marker": 804,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "903",
+        "marker": 805,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "904",
+        "marker": 806,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "905",
+        "marker": 807,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "906",
+        "marker": 808,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "907",
+        "marker": 809,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "908",
+        "marker": 810,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "909",
+        "marker": 811,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "910",
+        "marker": 812,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "911",
+        "marker": 813,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "912",
+        "marker": 814,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "913",
+        "marker": 815,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "914",
+        "marker": 816,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "915",
+        "marker": 817,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "916",
+        "marker": 818,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "917",
+        "marker": 819,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "918",
+        "marker": 820,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "919",
+        "marker": 821,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "920",
+        "marker": 822,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "921",
+        "marker": 823,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "922",
+        "marker": 824,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "923",
+        "marker": 825,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "924",
+        "marker": 826,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "925",
+        "marker": 827,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "926",
+        "marker": 828,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "927",
+        "marker": 829,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "928",
+        "marker": 830,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "929",
+        "marker": 831,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "930",
+        "marker": 832,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "931",
+        "marker": 833,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "932",
+        "marker": 834,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "933",
+        "marker": 835,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "934",
+        "marker": 836,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "935",
+        "marker": 837,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "936",
+        "marker": 838,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "937",
+        "marker": 839,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "938",
+        "marker": 840,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "939",
+        "marker": 841,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "940",
+        "marker": 842,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "941",
+        "marker": 843,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "942",
+        "marker": 844,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "943",
+        "marker": 845,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "944",
+        "marker": 846,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "945",
+        "marker": 847,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "946",
+        "marker": 848,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "947",
+        "marker": 849,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "948",
+        "marker": 850,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "949",
+        "marker": 851,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "950",
+        "marker": 852,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "951",
+        "marker": 853,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "952",
+        "marker": 854,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "953",
+        "marker": 855,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "954",
+        "marker": 856,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "955",
+        "marker": 857,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "956",
+        "marker": 858,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "957",
+        "marker": 859,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "958",
+        "marker": 860,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "959",
+        "marker": 861,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "960",
+        "marker": 862,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "961",
+        "marker": 863,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "962",
+        "marker": 864,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "963",
+        "marker": 865,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "964",
+        "marker": 866,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "965",
+        "marker": 867,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "966",
+        "marker": 868,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "967",
+        "marker": 869,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "968",
+        "marker": 870,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "969",
+        "marker": 871,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "970",
+        "marker": 872,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "971",
+        "marker": 873,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "972",
+        "marker": 874,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "973",
+        "marker": 875,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "974",
+        "marker": 876,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "975",
+        "marker": 877,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "976",
+        "marker": 878,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "977",
+        "marker": 879,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "978",
+        "marker": 880,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "979",
+        "marker": 881,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "980",
+        "marker": 882,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "981",
+        "marker": 883,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "982",
+        "marker": 884,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "983",
+        "marker": 885,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "984",
+        "marker": 886,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "985",
+        "marker": 887,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "986",
+        "marker": 888,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "987",
+        "marker": 889,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "988",
+        "marker": 890,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "989",
+        "marker": 891,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "990",
+        "marker": 892,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "991",
+        "marker": 893,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "992",
+        "marker": 894,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "993",
+        "marker": 895,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "994",
+        "marker": 896,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "995",
+        "marker": 897,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "996",
+        "marker": 898,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "997",
+        "marker": 899,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "998",
+        "marker": 900,
+        "holat": "zaxira"
+    },
+    {
+        "tur": "garaj",
+        "raqam": "999",
+        "marker": 901,
+        "holat": "zaxira"
+    }
+]
